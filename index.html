@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Política de Privacidad de la aplicación móvil Monio. Cumple RGPD, LOPDGDD, ePrivacy, CCPA y requisitos de Google Play Data Safety." />
+  <meta name="robots" content="index, follow" />
+  <title>Política de Privacidad — Monio (v2.0)</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #1a1a1a;
+      --text-muted: #555;
+      --accent: #6750a4;
+      --accent-soft: #ece6f6;
+      --border: #e5e5e5;
+      --code-bg: #f4f1fa;
+      --warn-bg: #fff4e5;
+      --warn-border: #ff9800;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --surface: #1c1b1f;
+        --text: #e6e1e5;
+        --text-muted: #a8a4a8;
+        --accent: #b69df8;
+        --accent-soft: #2a2335;
+        --border: #2c2a2f;
+        --code-bg: #2a2335;
+        --warn-bg: #3d2d15;
+        --warn-border: #ffb74d;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+    header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 8px;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      color: var(--text-muted);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+    h2 {
+      font-size: 1.35rem;
+      margin: 44px 0 12px;
+      letter-spacing: -0.3px;
+      color: var(--text);
+    }
+    h2::before {
+      content: "";
+      display: block;
+      width: 32px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 2px;
+      margin-bottom: 12px;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin: 24px 0 8px;
+      color: var(--text);
+    }
+    p { margin: 0 0 14px; }
+    ul, ol {
+      padding-left: 22px;
+      margin: 0 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+    a:hover { border-bottom-color: var(--accent); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.9rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.82rem;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+    }
+    tr:last-child td { border-bottom: none; }
+    code {
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88em;
+      color: var(--accent);
+      font-family: 'JetBrains Mono', 'Consolas', monospace;
+    }
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 24px 0 32px;
+      font-size: 0.92rem;
+    }
+    .toc-title {
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .toc ol {
+      margin: 0;
+      padding-left: 18px;
+      columns: 2;
+      column-gap: 24px;
+    }
+    .toc li { break-inside: avoid; margin-bottom: 4px; }
+    @media (max-width: 600px) {
+      .toc ol { columns: 1; }
+      .container { padding: 32px 18px 64px; }
+      h1 { font-size: 1.65rem; }
+      h2 { font-size: 1.2rem; }
+      table { font-size: 0.82rem; }
+      th, td { padding: 8px 10px; }
+    }
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 4px;
+      margin: 16px 0;
+      font-size: 0.92rem;
+    }
+    .legal-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 20px;
+      margin: 16px 0;
+    }
+    .legal-list ul { margin: 0; }
+    .version-note {
+      background: var(--warn-bg);
+      border-left: 3px solid var(--warn-border);
+      padding: 10px 14px;
+      border-radius: 4px;
+      margin: 20px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="badges">
+        <span class="badge">RGPD</span>
+        <span class="badge">LOPDGDD</span>
+        <span class="badge">ePrivacy</span>
+        <span class="badge">CCPA</span>
+        <span class="badge">Play Data Safety</span>
+      </div>
+      <h1>Política de Privacidad de Monio</h1>
+      <p class="subtitle">Versión 2.0 &middot; Fecha de entrada en vigor: 18 de abril de 2026</p>
+    </header>
+
+    <div class="highlight">
+      Monio está diseñada con un enfoque de <strong>minimización de datos</strong>. La mayor parte de tu información financiera (gastos, ingresos, facturas, metas) se almacena <strong>exclusivamente en tu dispositivo</strong> y nunca se comparte con nosotros, salvo que actives explícitamente funciones opcionales como la copia de seguridad en la nube.
+    </div>
+
+    <p>Esta Política de Privacidad describe cómo <strong>Monio</strong> ("la Aplicación", "nosotros") recopila, utiliza, almacena y protege la información de los usuarios ("tú", "usuario") al usar la aplicación móvil Monio para Android.</p>
+
+    <div class="legal-list">
+      <p style="margin: 0 0 6px; font-size: 0.9rem; color: var(--text-muted);">El tratamiento de tus datos se rige por:</p>
+      <ul>
+        <li><strong>Reglamento (UE) 2016/679</strong> (RGPD)</li>
+        <li><strong>Ley Orgánica 3/2018</strong> de Protección de Datos Personales y Garantía de Derechos Digitales (LOPDGDD)</li>
+        <li><strong>Directiva 2002/58/CE</strong> (ePrivacy) y sus transposiciones</li>
+        <li><strong>California Consumer Privacy Act</strong> (CCPA) para residentes en California</li>
+        <li><strong>Children's Online Privacy Protection Act</strong> (COPPA) para menores en EEUU</li>
+      </ul>
+    </div>
+
+    <p>Al usar Monio aceptas las prácticas descritas en esta política. Si no estás de acuerdo, no utilices la aplicación o desinstálala.</p>
+
+    <nav class="toc" aria-label="Índice">
+      <div class="toc-title">Índice</div>
+      <ol>
+        <li><a href="#responsable">Responsable del tratamiento</a></li>
+        <li><a href="#datos">Datos que recopilamos</a></li>
+        <li><a href="#finalidades">Finalidades y bases legales</a></li>
+        <li><a href="#automatizadas">Decisiones automatizadas</a></li>
+        <li><a href="#destinatarios">Destinatarios y subprocesadores</a></li>
+        <li><a href="#conservacion">Conservación de datos</a></li>
+        <li><a href="#derechos">Tus derechos (RGPD)</a></li>
+        <li><a href="#borrado">Borrado de cuenta</a></li>
+        <li><a href="#seguridad">Medidas de seguridad</a></li>
+        <li><a href="#menores">Menores de edad</a></li>
+        <li><a href="#ccpa">Usuarios de California (CCPA)</a></li>
+        <li><a href="#data-safety">Google Play Data Safety</a></li>
+        <li><a href="#cookies">Cookies e identificadores</a></li>
+        <li><a href="#cambios">Cambios en esta política</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#historial">Historial de versiones</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="responsable">1. Responsable del tratamiento</h2>
+    <ul>
+      <li><strong>Responsable:</strong> Bosco (desarrollador independiente, sin personalidad jurídica empresarial)</li>
+      <li><strong>País de establecimiento:</strong> España</li>
+      <li><strong>Email de contacto para asuntos de privacidad:</strong> <a href="mailto:bosco241299@gmail.com">bosco241299@gmail.com</a></li>
+      <li><strong>Delegado de Protección de Datos (DPO):</strong> No se ha designado DPO por no concurrir los supuestos del art. 37 RGPD (tratamiento no a gran escala, sin categorías especiales). Las consultas se atienden directamente por el Responsable.</li>
+    </ul>
+
+    <h2 id="datos">2. Datos que recopilamos</h2>
+    <p>Monio sigue el principio de <strong>minimización de datos</strong> (art. 5.1.c RGPD). La mayor parte de la información se almacena <strong>únicamente en tu dispositivo</strong> y nunca sale de él salvo que actives funciones opcionales.</p>
+
+    <h3>2.1 Datos almacenados localmente (no salen del dispositivo)</h3>
+    <ul>
+      <li>Ingresos, gastos, facturas y pendientes que registras manualmente</li>
+      <li>Categorías, descripciones y fechas de tus transacciones</li>
+      <li>Metas de ahorro, objetivos financieros y saldo de cuentas de ahorro</li>
+      <li>Preferencias de la app: moneda, tema, notificaciones, bloqueo biométrico, frecuencia de backup</li>
+    </ul>
+    <p><strong>Base legal:</strong> ejecución del contrato (art. 6.1.b RGPD).</p>
+
+    <h3>2.2 Datos procesados por Firebase (opcional — copia de seguridad)</h3>
+    <p>Si activas la copia de seguridad en la nube, se transmiten y almacenan en <strong>Google Firebase (Firestore)</strong> los siguientes datos:</p>
+    <ul>
+      <li>Un identificador único anónimo (UID) generado por Firebase Authentication</li>
+      <li>Un snapshot cifrado en tránsito (TLS 1.2+) con tus transacciones financieras en formato JSON</li>
+      <li>Metadatos de la copia: fecha de creación (timestamp), tamaño en bytes, versión del esquema</li>
+      <li>Si vinculas una cuenta: tu correo electrónico y el hash bcrypt de la contraseña (nunca almacenamos la contraseña en claro)</li>
+    </ul>
+    <p><strong>Región de procesamiento:</strong> multi-región Europa (<code>eur3</code>). Tus datos se almacenan en centros de datos ubicados en la Unión Europea.</p>
+    <p><strong>Base legal:</strong> consentimiento explícito (art. 6.1.a RGPD). Puedes retirarlo desde Ajustes → Copia de seguridad → Desactivar copia automática + Cerrar sesión.</p>
+
+    <h3>2.3 Datos recopilados por Google AdMob (usuarios gratuitos)</h3>
+    <p>Si usas la versión gratuita, Monio muestra anuncios en banner proporcionados por <strong>Google AdMob</strong>. Según el nivel de consentimiento que otorgues a través del diálogo que se muestra la primera vez que abres la app (User Messaging Platform — CMP basado en IAB TCF v2.2), Google puede recopilar:</p>
+    <ul>
+      <li><strong>Identificador de publicidad de Android (AdID)</strong> — reseteable y desactivable por el usuario desde Ajustes del dispositivo → Google → Anuncios</li>
+      <li><strong>Firebase Installation ID</strong> — identificador técnico del SDK, no asociado a ti personalmente</li>
+      <li>Datos técnicos del dispositivo: modelo, versión de Android, idioma, país (derivado de la IP), tipo de red</li>
+      <li>Datos de uso del anuncio: impresiones, clics, duración de visualización</li>
+    </ul>
+    <p>Si <strong>rechazas</strong> el consentimiento para anuncios personalizados, Google servirá <strong>anuncios no personalizados</strong> (publicidad contextual sin targeting).</p>
+    <p>Los <strong>usuarios con suscripción premium activa no ven anuncios</strong> y, por tanto, AdMob no procesa datos sobre ellos.</p>
+    <p><strong>Base legal:</strong></p>
+    <ul>
+      <li>Anuncios <strong>personalizados</strong>: consentimiento explícito (art. 6.1.a RGPD + ePrivacy art. 5.3).</li>
+      <li>Anuncios <strong>no personalizados</strong>: interés legítimo (art. 6.1.f RGPD), con derecho de oposición.</li>
+    </ul>
+
+    <h3>2.4 Datos recopilados por Google Play Billing (suscripción premium)</h3>
+    <p>Si adquieres la suscripción premium, <strong>Google Play</strong> gestiona íntegramente la transacción. Monio <strong>no recibe ni almacena</strong> datos de pago (tarjetas, cuentas bancarias, IBAN). Solo recibimos:</p>
+    <ul>
+      <li>Un token opaco de compra (<code>purchaseToken</code>) para validar que la suscripción está activa</li>
+      <li>El estado de la suscripción (activa / cancelada / en periodo de gracia)</li>
+      <li>El ID de producto adquirido</li>
+    </ul>
+    <p><strong>Base legal:</strong> ejecución del contrato (art. 6.1.b RGPD).</p>
+
+    <h3>2.5 Datos recopilados por Firebase Analytics</h3>
+    <p>Monio utiliza <strong>Firebase Analytics</strong> (si has dado consentimiento) para entender el uso agregado de la app y detectar fallos técnicos. Los datos son <strong>pseudonimizados</strong>:</p>
+    <ul>
+      <li>Pantallas visitadas (sin contenido personal)</li>
+      <li>Eventos de uso predefinidos: <code>app_open</code>, <code>screen_view</code>, <code>first_open</code>, <code>session_start</code></li>
+      <li>Información técnica del dispositivo: modelo, versión de Android, región (país, no ciudad)</li>
+      <li>Firebase Installation ID y, con consentimiento explícito, AdID</li>
+    </ul>
+    <p><strong>Importante:</strong> Monio <strong>no envía</strong> a Firebase Analytics ninguna cantidad, categoría, descripción o contenido de tus transacciones financieras.</p>
+    <p><strong>Base legal:</strong> consentimiento (art. 6.1.a RGPD). Desactivable en Ajustes → Privacidad.</p>
+
+    <h3>2.6 Identificadores técnicos — resumen</h3>
+    <table>
+      <thead>
+        <tr><th>Identificador</th><th>Emisor</th><th>Propósito</th><th>Duración</th><th>Cómo desactivar</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Firebase UID</td><td>Firebase Auth</td><td>Identificar al usuario en backups</td><td>Permanente hasta borrado</td><td>Cerrar sesión + borrar cuenta</td></tr>
+        <tr><td>Firebase Installation ID</td><td>Firebase SDK</td><td>Identificar la instalación</td><td>Hasta reinstalar la app</td><td>Reinstalar la app</td></tr>
+        <tr><td>Advertising ID (AdID)</td><td>Google Play Services</td><td>Servir anuncios AdMob</td><td>Reseteable por el usuario</td><td>Ajustes → Google → Anuncios → Eliminar AdID</td></tr>
+        <tr><td>Purchase Token</td><td>Google Play Billing</td><td>Validar suscripción premium</td><td>Vida de la suscripción</td><td>Cancelar suscripción</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="finalidades">3. Finalidades y bases legales del tratamiento</h2>
+    <table>
+      <thead>
+        <tr><th>Finalidad</th><th>Datos tratados</th><th>Base legal</th><th>¿Opcional?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Funcionamiento interno de la app</td><td>Datos locales</td><td>Ejecución del contrato (6.1.b)</td><td>No</td></tr>
+        <tr><td>Copia de seguridad en la nube</td><td>Snapshot + UID en Firestore</td><td>Consentimiento (6.1.a)</td><td>Sí</td></tr>
+        <tr><td>Vinculación de cuenta por email</td><td>Email + hash bcrypt</td><td>Consentimiento (6.1.a)</td><td>Sí</td></tr>
+        <tr><td>Anuncios personalizados</td><td>AdID + datos técnicos</td><td>Consentimiento (6.1.a + ePrivacy)</td><td>Sí</td></tr>
+        <tr><td>Anuncios no personalizados</td><td>Datos técnicos mínimos</td><td>Interés legítimo (6.1.f)</td><td>Sí (oponiéndote)</td></tr>
+        <tr><td>Gestión de suscripción premium</td><td>Purchase token</td><td>Ejecución del contrato (6.1.b)</td><td>No (si la contratas)</td></tr>
+        <tr><td>Análisis agregado de uso</td><td>Firebase Analytics</td><td>Consentimiento (6.1.a)</td><td>Sí</td></tr>
+        <tr><td>Recordatorio diario local</td><td>Preferencia local</td><td>Consentimiento opt-in</td><td>Sí</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="automatizadas">4. Decisiones automatizadas y perfilado</h2>
+    <p>Monio utiliza algoritmos <strong>deterministas y transparentes</strong> (no Machine Learning) para:</p>
+    <ul>
+      <li>Calcular tu saldo disponible del mes en tiempo real</li>
+      <li>Proyectar cómo terminará tu mes según el gasto medio diario</li>
+      <li>Mostrar insights comparativos (ej: "este mes has gastado un 15 % más que el anterior")</li>
+    </ul>
+    <p><strong>Estos cálculos no producen efectos jurídicos ni afectan significativamente a tus derechos</strong> en el sentido del art. 22 RGPD. Son meras herramientas de ayuda a la decisión. La app <strong>nunca toma decisiones automáticas</strong> por ti (no mueve dinero, no contrata nada, no comparte recomendaciones con terceros).</p>
+    <p>No realizamos perfilado comercial con tus datos financieros.</p>
+
+    <h2 id="destinatarios">5. Destinatarios (encargados y subcontratistas)</h2>
+    <p>Monio <strong>no vende</strong> tus datos a terceros bajo ninguna circunstancia. Los únicos encargados del tratamiento son:</p>
+    <table>
+      <thead>
+        <tr><th>Proveedor</th><th>Entidad</th><th>Finalidad</th><th>Ubicación</th><th>Política</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Google Firebase</strong></td><td>Google Ireland Ltd.</td><td>Auth, Firestore, Analytics</td><td>UE + EEUU</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">link</a></td></tr>
+        <tr><td><strong>Google AdMob</strong></td><td>Google Ireland Ltd.</td><td>Anuncios</td><td>UE + EEUU</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">link</a></td></tr>
+        <tr><td><strong>Google Play Billing</strong></td><td>Google Ireland Ltd.</td><td>Pagos de suscripción</td><td>UE + EEUU</td><td><a href="https://play.google.com/about/play-terms" target="_blank" rel="noopener">link</a></td></tr>
+      </tbody>
+    </table>
+    <p>Todos los encargados han firmado <strong>Acuerdos de Tratamiento de Datos (DPA)</strong> conformes al art. 28 RGPD.</p>
+
+    <h3>5.1 Transferencias internacionales (fuera del EEE)</h3>
+    <p>Google puede transferir datos a centros de datos en Estados Unidos. Estas transferencias se amparan en:</p>
+    <ul>
+      <li><strong>Cláusulas Contractuales Tipo (SCCs)</strong> aprobadas por la Comisión Europea — Decisión de Ejecución (UE) 2021/914.</li>
+      <li><strong>EU–U.S. Data Privacy Framework</strong> (Decisión de adecuación de julio 2023), al que Google LLC está certificado.</li>
+    </ul>
+    <p>Tienes derecho a solicitar una copia de estas cláusulas contactando con el Responsable.</p>
+
+    <h2 id="conservacion">6. Conservación de los datos</h2>
+    <table>
+      <thead>
+        <tr><th>Tipo de dato</th><th>Tiempo de conservación</th><th>Qué pasa al finalizar</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Datos locales en el dispositivo</td><td>Mientras tengas la app instalada</td><td>Se eliminan al desinstalar</td></tr>
+        <tr><td>Copia de seguridad en Firestore</td><td>Mientras tengas la cuenta activa</td><td>Cada copia sobrescribe la anterior</td></tr>
+        <tr><td>Cuenta Firebase (UID + email)</td><td>Hasta solicitud de borrado</td><td>Ver sección 8</td></tr>
+        <tr><td>Logs técnicos de errores</td><td>Máx. 90 días</td><td>Rotación automática</td></tr>
+        <tr><td>Datos de AdMob</td><td>Máx. 14 meses</td><td>Eliminación automática por Google</td></tr>
+        <tr><td>Firebase Analytics</td><td>Máx. 14 meses</td><td>Eliminación automática</td></tr>
+        <tr><td>Datos fiscales de suscripción</td><td>6 años (obligación fiscal ES)</td><td>Anonimización</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="derechos">7. Tus derechos (RGPD arts. 15–22)</h2>
+    <table>
+      <thead>
+        <tr><th>Derecho</th><th>Qué significa</th><th>Cómo ejercerlo</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Acceso</strong> (art. 15)</td><td>Saber qué datos tenemos</td><td>Email a bosco241299@gmail.com</td></tr>
+        <tr><td><strong>Rectificación</strong> (art. 16)</td><td>Corregir datos inexactos</td><td>Desde la app o email</td></tr>
+        <tr><td><strong>Supresión</strong> (art. 17)</td><td>"Derecho al olvido"</td><td>Botón en Ajustes o web (sec. 8)</td></tr>
+        <tr><td><strong>Limitación</strong> (art. 18)</td><td>Restringir tratamiento</td><td>Email</td></tr>
+        <tr><td><strong>Portabilidad</strong> (art. 20)</td><td>Recibir datos en formato estructurado</td><td>Ajustes → Exportar (CSV)</td></tr>
+        <tr><td><strong>Oposición</strong> (art. 21)</td><td>Oponerte a interés legítimo</td><td>Email o diálogo de consentimiento</td></tr>
+        <tr><td><strong>Retirar consentimiento</strong> (art. 7.3)</td><td>Revocar permisos</td><td>Ajustes → Privacidad</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Plazo de respuesta:</strong> 30 días naturales, prorrogables otros 60 si la solicitud es compleja (art. 12.3 RGPD).</p>
+
+    <h3>7.1 Reclamación ante autoridad de control</h3>
+    <ul>
+      <li><strong>España:</strong> Agencia Española de Protección de Datos — <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a></li>
+      <li><strong>Unión Europea:</strong> la autoridad de tu país de residencia</li>
+      <li><strong>Lista completa:</strong> <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_es" target="_blank" rel="noopener">edpb.europa.eu</a></li>
+    </ul>
+
+    <h2 id="borrado">8. Borrado de cuenta y datos</h2>
+    <p>Puedes solicitar el borrado completo por <strong>dos vías</strong>:</p>
+
+    <h3>8.1 Desde la app (si la tienes instalada)</h3>
+    <ol>
+      <li>Abre Monio → Ajustes</li>
+      <li>Sección "Cuenta" → "Cerrar sesión" elimina la asociación de tu email con este dispositivo</li>
+      <li>Sección "Datos" → "Borrar todos los datos" elimina los datos locales</li>
+      <li>Para borrado completo de la cuenta en Firebase, usa la vía 8.2</li>
+    </ol>
+
+    <h3>8.2 Desde la web (sin necesidad de tener la app instalada)</h3>
+    <p>Envía un email a <a href="mailto:bosco241299@gmail.com?subject=Borrar%20cuenta%20Monio"><strong>bosco241299@gmail.com</strong></a> con:</p>
+    <ul>
+      <li><strong>Asunto:</strong> "Borrar cuenta Monio"</li>
+      <li><strong>Cuerpo:</strong> el email con el que te registraste en la app</li>
+    </ul>
+    <p>Procederemos a eliminar tu cuenta y todos los datos asociados en un plazo máximo de <strong>30 días</strong>, enviándote confirmación por email.</p>
+    <p>Los datos que se eliminarán: UID Firebase, email vinculado, copias de seguridad en Firestore, metadatos de backup. <strong>Los datos que hubieras exportado previamente a CSV y descargado a tu dispositivo permanecen bajo tu control</strong>.</p>
+
+    <h2 id="seguridad">9. Medidas de seguridad</h2>
+    <p>Aplicamos medidas técnicas y organizativas apropiadas al riesgo (art. 32 RGPD):</p>
+    <ul>
+      <li><strong>Cifrado en tránsito</strong> (HTTPS/TLS 1.2+) para todas las comunicaciones con Firebase y Google Play</li>
+      <li><strong>Cifrado en reposo</strong> (AES-256) de los backups en Firestore por parte de Google</li>
+      <li><strong>Autenticación obligatoria</strong> en Firestore — reglas de seguridad impiden acceso cruzado entre usuarios</li>
+      <li><strong>Bloqueo biométrico</strong> opcional dentro de la app (huella, cara, PIN o patrón)</li>
+      <li><strong>Ofuscación del código</strong> mediante R8 en la versión publicada</li>
+      <li><strong>Minimización</strong> — solo recogemos lo estrictamente necesario</li>
+      <li><strong>Auditoría periódica</strong> de reglas de Firestore y dependencias</li>
+    </ul>
+    <p>Ante un incidente de seguridad que afecte a datos personales, <strong>notificaremos a la AEPD en un plazo máximo de 72 horas</strong> y a los usuarios afectados sin dilación indebida (arts. 33–34 RGPD).</p>
+
+    <h2 id="menores">10. Menores de edad</h2>
+    <p>Monio <strong>no está dirigida a menores de 14 años</strong> (edad mínima para prestar consentimiento digital en España, art. 7 LOPDGDD). Para otros países:</p>
+    <ul>
+      <li><strong>Unión Europea:</strong> edad mínima según país (13–16 años)</li>
+      <li><strong>EEUU (COPPA):</strong> 13 años</li>
+      <li><strong>Resto del mundo:</strong> 13 años por defecto</li>
+    </ul>
+    <p>No recopilamos conscientemente datos de menores por debajo de la edad mínima aplicable. Si detectas que un menor ha proporcionado datos sin consentimiento parental, contacta con nosotros y los eliminaremos inmediatamente.</p>
+
+    <h2 id="ccpa">11. Usuarios de California (CCPA)</h2>
+    <p>Los residentes en California tienen derechos adicionales bajo la <strong>California Consumer Privacy Act</strong> (CCPA) y la <strong>CPRA</strong>:</p>
+    <ul>
+      <li>Derecho a <strong>saber</strong> qué información personal recopilamos</li>
+      <li>Derecho a <strong>eliminar</strong> tu información personal</li>
+      <li>Derecho a <strong>corregir</strong> información inexacta</li>
+      <li>Derecho a <strong>optar por no vender ni compartir</strong> tu información — <strong>Monio no vende datos</strong> en el sentido del CCPA §1798.140(ad)</li>
+      <li>Derecho a <strong>no ser discriminado</strong> por ejercer tus derechos CCPA</li>
+    </ul>
+    <p>Para ejercer estos derechos, escribe a <a href="mailto:bosco241299@gmail.com?subject=Solicitud%20CCPA">bosco241299@gmail.com</a> con asunto <strong>"Solicitud CCPA"</strong>.</p>
+
+    <h2 id="data-safety">12. Google Play Data Safety — resumen</h2>
+    <table>
+      <tbody>
+        <tr><td>¿Se recopilan datos?</td><td>Sí, con consentimiento</td></tr>
+        <tr><td>¿Se comparten con terceros?</td><td>Solo con Google (Firebase, AdMob, Billing). Nunca venta.</td></tr>
+        <tr><td>¿Están cifrados en tránsito?</td><td>Sí (TLS 1.2+)</td></tr>
+        <tr><td>¿Puedes solicitar su eliminación?</td><td>Sí — vía app y web</td></tr>
+        <tr><td>¿Se siguen prácticas de seguridad familiares?</td><td>Sí</td></tr>
+        <tr><td>¿Aprobada para familias?</td><td>No (no dirigida a menores)</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="cookies">13. Cookies y tecnologías similares</h2>
+    <p>Monio <strong>no usa cookies HTTP</strong> al ser una aplicación nativa Android. Utiliza tecnologías equivalentes:</p>
+    <ul>
+      <li><strong>Local storage</strong> (SharedPreferences, Room SQLite) — sólo en tu dispositivo</li>
+      <li><strong>Identificadores de SDK</strong> — descritos en sección 2.6</li>
+      <li><strong>WorkManager</strong> para tareas programadas — no almacena datos personales</li>
+    </ul>
+    <p>El sitio web de esta política (hospedado en GitHub Pages) <strong>no usa cookies ni analytics propios</strong>.</p>
+
+    <h2 id="cambios">14. Cambios en esta política</h2>
+    <p>Los cambios se publicarán en la misma URL con:</p>
+    <ul>
+      <li>Actualización del número de versión (semántica: <code>MAJOR.MINOR</code>)</li>
+      <li>Actualización de la fecha de "Última actualización"</li>
+      <li>Changelog visible en la sección 16</li>
+    </ul>
+    <p>Si los cambios son <strong>sustanciales</strong> (afectan a finalidades, bases legales o destinatarios), solicitaremos de nuevo tu consentimiento al abrir la app (<em>re-consent</em>).</p>
+
+    <h2 id="contacto">15. Contacto</h2>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:bosco241299@gmail.com">bosco241299@gmail.com</a></li>
+      <li><strong>Responsable:</strong> Bosco (desarrollador independiente)</li>
+      <li><strong>País:</strong> España</li>
+      <li><strong>Tiempo medio de respuesta:</strong> 2–5 días hábiles</li>
+    </ul>
+
+    <h2 id="historial">16. Historial de versiones</h2>
+    <table>
+      <thead>
+        <tr><th>Versión</th><th>Fecha</th><th>Cambios principales</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1.0</td><td>2026-04-17</td><td>Versión inicial. Cobertura básica RGPD + LOPDGDD.</td></tr>
+        <tr><td><strong>2.0</strong></td><td><strong>2026-04-18</strong></td><td>CCPA, Data Safety Play, identificadores técnicos, borrado web, región <code>eur3</code>, decisiones automatizadas, edad 14 ES, SCCs + DPF, cookies, changelog.</td></tr>
+      </tbody>
+    </table>
+
+    <footer>
+      Versión 2.0 &middot; 18 de abril de 2026 &middot; Monio App &middot; <a href="mailto:bosco241299@gmail.com">bosco241299@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
